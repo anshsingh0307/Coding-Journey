@@ -145,6 +145,7 @@ Feel free to follow my journey and grow together!
 | [0204-count-primes](https://github.com/anshsingh0307/Coding-Journey/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/anshsingh0307/Coding-Journey/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anshsingh0307/Coding-Journey/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/anshsingh0307/Coding-Journey/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anshsingh0307/Coding-Journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/anshsingh0307/Coding-Journey/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/anshsingh0307/Coding-Journey/tree/master/1025-divisor-game) |
@@ -435,6 +436,7 @@ Feel free to follow my journey and grow together!
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/anshsingh0307/Coding-Journey/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/anshsingh0307/Coding-Journey/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
