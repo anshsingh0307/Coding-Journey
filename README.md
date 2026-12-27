@@ -167,6 +167,7 @@ Feel free to follow my journey and grow together!
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/anshsingh0307/Coding-Journey/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/anshsingh0307/Coding-Journey/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/anshsingh0307/Coding-Journey/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/anshsingh0307/Coding-Journey/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/anshsingh0307/Coding-Journey/tree/master/3945-digit-frequency-score) |
 ## Sorting
 |  |
@@ -204,6 +205,7 @@ Feel free to follow my journey and grow together!
 | [2942-find-words-containing-character](https://github.com/anshsingh0307/Coding-Journey/tree/master/2942-find-words-containing-character) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshsingh0307/Coding-Journey/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/anshsingh0307/Coding-Journey/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3894-traffic-signal-color](https://github.com/anshsingh0307/Coding-Journey/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
@@ -239,6 +241,7 @@ Feel free to follow my journey and grow together!
 | [0067-add-binary](https://github.com/anshsingh0307/Coding-Journey/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/anshsingh0307/Coding-Journey/tree/master/0735-asteroid-collision) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshsingh0307/Coding-Journey/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/anshsingh0307/Coding-Journey/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/anshsingh0307/Coding-Journey/tree/master/3925-concatenate-array-with-reverse) |
 ## Two Pointers
 |  |
